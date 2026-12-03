@@ -90,6 +90,24 @@ document.addEventListener("DOMContentLoaded", function () {
       });
     });
 
+    // Interação fluida de hover no desktop para o mega menu (mantendo clique e teclado)
+    var megaEl = navLista.querySelector(".nav-mega");
+    var hoverTimer = null;
+    if (megaEl && window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
+      megaEl.addEventListener("pointerenter", function () {
+        if (!header.classList.contains("is-wide")) return;
+        clearTimeout(hoverTimer);
+        megaEl.setAttribute("open", "");
+      });
+      megaEl.addEventListener("pointerleave", function () {
+        if (!header.classList.contains("is-wide")) return;
+        clearTimeout(hoverTimer);
+        hoverTimer = setTimeout(function () {
+          megaEl.removeAttribute("open");
+        }, 160);
+      });
+    }
+
     // Fecha o mega menu ao clicar fora ou pressionar Escape
     document.addEventListener("click", function (e) {
       var mega = navLista.querySelector(".nav-mega[open]");
