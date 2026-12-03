@@ -1,0 +1,113 @@
+====================================================================
+ SITE PESSOAL — GUSTAVO RODRIGUES DA SILVA
+ Guia rápido de upload e edição
+====================================================================
+
+O QUE TEM AQUI DENTRO
+----------------------
+index.html        -> a página em si (todo o texto do site está aqui)
+css/style.css      -> as cores, fontes e o layout
+js/script.js       -> o menu mobile e as pequenas animações
+images/            -> sua foto, os logos dos clientes e o favicon
+robots.txt         -> instrução para os mecanismos de busca indexarem o site
+sitemap.xml         -> mapa do site para o Google/Bing
+llms.txt            -> resumo do site em texto simples, pensado para
+                       ferramentas de IA (GEO)
+
+Não existe "banco de dados" nem instalação: é só HTML, CSS e
+JavaScript puro. Funciona em qualquer hospedagem, sem precisar de
+WordPress, PHP ou qualquer outra coisa.
+
+
+COMO SUBIR NO SEU SERVIDOR
+----------------------------
+1. Acesse o painel da sua hospedagem (cPanel, Hostinger, etc.) ou
+   um cliente de FTP (FileZilla, por exemplo).
+2. Vá até a pasta raiz do domínio gustavors.me (geralmente chamada
+   de "public_html" ou "www").
+3. Se já existir um site antigo lá, faça um backup antes de apagar
+   qualquer coisa.
+4. Envie TODOS os arquivos e pastas deste pacote (index.html, css/,
+   js/, images/, robots.txt, sitemap.xml, llms.txt) mantendo a
+   mesma estrutura de pastas.
+5. Acesse gustavors.me no navegador pra conferir se está tudo certo.
+
+
+COMO EDITAR OS TEXTOS
+------------------------
+Abra o arquivo index.html em qualquer editor de texto (Bloco de
+Notas, TextEdit, VS Code, Notepad++, etc. — não precisa ser
+programador).
+
+Procure pelos comentários escritos assim:
+   <!-- EDITAR: ... -->
+Eles marcam exatamente os trechos pensados pra você trocar: título
+do topo, texto sobre você, textos dos serviços e chamada de contato.
+Só altere o texto que fica entre as tags (as marcações como <h1>,
+<p> etc. podem continuar do jeito que estão).
+
+
+COMO TROCAR A FOTO
+---------------------
+Sua foto já está em: images/gustavo-foto.jpg
+Pra trocar, é só substituir esse arquivo por uma foto nova com o
+MESMO NOME, ou trocar o caminho no index.html:
+
+   <img class="sobre__foto" src="images/gustavo-foto.jpg" ...>
+
+Dica: prefira uma foto vertical, bem enquadrada e com boa
+iluminação — funciona melhor no formato do site.
+
+
+COMO TROCAR OS LOGOS DOS CLIENTES
+-------------------------------------
+Hoje os clientes aparecem como "placeholders" (caixinhas só com o
+nome escrito), esperando os arquivos reais dos logotipos.
+
+Quando tiver os arquivos (Estácio, Piracanjuba, Axia Energia, Veloe,
+Stara Máquinas Agrícolas):
+
+1. Salve cada logotipo dentro da pasta images/clientes/, de
+   preferência em PNG com fundo transparente. Sugestão de nomes:
+   images/clientes/estacio.png
+   images/clientes/piracanjuba.png
+   images/clientes/axia-energia.png
+   images/clientes/veloe.png
+   images/clientes/stara.png
+
+2. No index.html, procure pela seção "CLIENTES" e troque cada linha
+   assim:
+
+   ANTES:
+   <li class="logo-cliente"><span class="logo-cliente__nome">Piracanjuba</span></li>
+
+   DEPOIS:
+   <li class="logo-cliente"><img src="images/clientes/piracanjuba.png" alt="Logotipo Piracanjuba"></li>
+
+   Repita pra cada cliente. O quadradinho branco já está pronto pra
+   receber a imagem — só cole o <img> no lugar do <span>.
+
+
+TROCAR NÚMERO DE WHATSAPP OU E-MAIL
+---------------------------------------
+O número de WhatsApp usado é o do seu currículo. Se quiser trocar,
+procure no index.html por "wa.me" (aparece duas vezes) e troque o
+número depois de "wa.me/" (formato: 55 + DDD + número, sem espaços
+ou traços). Pra trocar o e-mail, procure por "mailto:".
+
+
+PRÓXIMOS PASSOS OPCIONAIS (SEO/GEO)
+---------------------------------------
+- Google Search Console: cadastre gustavors.me, envie o
+  sitemap.xml e cole a tag de verificação no espaço reservado no
+  <head> do index.html (tem um comentário indicando o lugar).
+- Google Analytics / Tag Manager: mesmo espaço reservado.
+- Depois de subir o site, teste em https://pagespeed.web.dev e em
+  https://search.google.com/test/rich-results (pra validar os
+  dados estruturados).
+
+
+DÚVIDAS
+---------
+Qualquer ajuste de texto, cor, seção nova ou nova versão (em
+inglês, por exemplo) é só voltar nessa conversa e pedir.

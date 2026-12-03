@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="text-scale" content="scale">
+
+<!-- ===================================================================
+     TEMPLATE DE PÁGINA DE SERVIÇO
+     Ao criar uma nova página a partir deste modelo:
+     1. Salve em uma pasta própria, ex.: servicos/seo-estrategico/index.html
+     2. Troque "noindex, nofollow" por "index, follow" abaixo
+     3. Atualize <title>, meta description, canonical, Open Graph e JSON-LD
+     4. Adicione a nova URL no sitemap.xml e no llms.txt
+     =================================================================== -->
+<title>[Nome do Serviço] | Gustavo Rodrigues da Silva</title>
+<meta name="description" content="[Descrição objetiva do serviço em até ~155 caracteres.]">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://gustavors.me/servicos/[slug-do-servico]/">
+<meta name="author" content="Gustavo Rodrigues da Silva">
+
+<!-- Open Graph / redes sociais -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="[Nome do Serviço] | Gustavo Rodrigues da Silva">
+<meta property="og:description" content="[Descrição objetiva do serviço para redes sociais.]">
+<meta property="og:url" content="https://gustavors.me/servicos/[slug-do-servico]/">
+<meta property="og:image" content="https://gustavors.me/images/gustavo-foto.jpg">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+
+<!-- Tipografia (Google Fonts) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="/css/style.css">
+
+<script type="speculationrules">
+{
+  "prefetch": [
+    {
+      "tag": "site-prefetch",
+      "where": {
+        "and": [
+          { "href_matches": "/*" },
+          { "not": { "selector_matches": ".do-not-prerender" } },
+          { "not": { "selector_matches": "[rel~=nofollow]" } }
+        ]
+      },
+      "eagerness": "eager"
+    }
+  ],
+  "prerender": [
+    {
+      "tag": "site-prerender",
+      "where": {
+        "and": [
+          { "href_matches": "/*" },
+          { "not": { "selector_matches": ".do-not-prerender" } },
+          { "not": { "selector_matches": "[rel~=nofollow]" } }
+        ]
+      },
+      "eagerness": "moderate"
+    }
+  ]
+}
+</script>
+
+<!-- Dados estruturados (JSON-LD) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "@id": "https://gustavors.me/servicos/[slug-do-servico]/#service",
+      "name": "[Nome do Serviço]",
+      "description": "[Descrição detalhada do serviço.]",
+      "url": "https://gustavors.me/servicos/[slug-do-servico]/",
+      "provider": {
+        "@type": "Person",
+        "@id": "https://gustavors.me/#person",
+        "name": "Gustavo Rodrigues da Silva",
+        "url": "https://gustavors.me/"
+      },
+      "areaServed": [
+        { "@type": "Country", "name": "Brasil" },
+        { "@type": "Country", "name": "Portugal" },
+        { "@type": "Country", "name": "United States" }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://gustavors.me/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Serviços",
+          "item": "https://gustavors.me/servicos/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "[Nome do Serviço]",
+          "item": "https://gustavors.me/servicos/[slug-do-servico]/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<a class="pular-conteudo" href="#conteudo-principal">Pular para o conteúdo</a>
+
+<!-- ============================== HEADER ============================== -->
+<header class="cabecalho">
+  <div class="container cabecalho__linha">
+    <a href="/" class="marca">Gustavo<span class="marca__ponto">.</span></a>
+
+    <nav class="nav-principal" aria-label="Navegação principal">
+      <button
+        class="nav-toggle"
+        type="button"
+        popovertarget="nav-lista"
+        popovertargetaction="toggle"
+        aria-controls="nav-lista"
+      >
+        <svg class="nav-toggle__icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="4" y1="7" x2="20" y2="7"/>
+          <line x1="4" y1="12" x2="20" y2="12"/>
+          <line x1="4" y1="17" x2="20" y2="17"/>
+        </svg>
+        <span>Menu</span>
+      </button>
+      <ul id="nav-lista" class="nav-lista" popover="auto">
+        <li><a href="/servicos/" aria-current="page">Serviços</a></li>
+        <li><a href="/servicos/seo-agentico/">SEO Agêntico</a></li>
+        <li><a href="/#metodo">Método</a></li>
+        <li><a href="/#projetos">Projetos</a></li>
+        <li><a href="/#sobre">Sobre</a></li>
+        <li><a href="#contato" class="nav-cta">Contato</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo-principal">
+
+  <!-- ============================== HERO ============================== -->
+  <section class="hero hero--interna">
+    <div class="hero__sinal" aria-hidden="true">
+      <svg viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+        <circle class="anel anel--1" cx="300" cy="300" r="120"/>
+        <circle class="anel anel--2" cx="300" cy="300" r="200"/>
+        <circle class="anel anel--3" cx="300" cy="300" r="280"/>
+        <circle class="ponto" cx="300" cy="300" r="14"/>
+      </svg>
+    </div>
+
+    <div class="container hero__conteudo">
+      <nav class="breadcrumb" aria-label="Breadcrumbs">
+        <ol>
+          <li><a href="/">Início</a></li>
+          <li><a href="/servicos/">Serviços</a></li>
+          <li><a href="/servicos/[slug-do-servico]/" aria-current="page">[Nome do Serviço]</a></li>
+        </ol>
+      </nav>
+
+      <p class="etiqueta etiqueta--clara">CONSULTORIA · [CATEGORIA]</p>
+      <h1 class="hero__titulo">[Título principal do serviço]</h1>
+      <p class="hero__chamada">[Frase curta de posicionamento.]</p>
+      <p class="hero__texto">
+        [Parágrafo de abertura explicando para quem é este serviço, qual problema resolve e qual resultado gera.]
+      </p>
+
+      <div class="hero__acoes">
+        <a href="https://wa.me/5551995383247?text=Oi%20Gustavo%2C%20vim%20pelo%20seu%20site%20e%20quero%20falar%20sobre%20[Nome%20do%20Servi%C3%A7o]"
+           class="botao botao--principal" target="_blank" rel="noopener">
+          Falar no WhatsApp
+        </a>
+        <a href="#escopo" class="botao botao--fantasma">Ver o que está incluído</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== EXPERIÊNCIA (1ª PESSOA) ============================== -->
+  <section id="experiencia" class="secao secao--clara" aria-labelledby="experiencia-titulo">
+    <div class="container experiencia-grade">
+      <div class="conteudo-prosa">
+        <p class="etiqueta">NA PRIMEIRA PESSOA</p>
+        <h2 id="experiencia-titulo" class="secao__titulo">
+          [Título contando como minha experiência se aplica a este serviço]
+        </h2>
+        <p>[Parágrafo 1 em primeira pessoa conectando minha trajetória de ~20 anos em design/comunicação/produção digital e quase 8 anos em SEO, growth e automação com este serviço.]</p>
+        <p>[Parágrafo 2 em primeira pessoa pontuando desafios práticos em agências, startups, consultorias e operação.]</p>
+      </div>
+
+      <aside class="painel-experiencia" aria-label="Destaques da experiência aplicada">
+        <h3>Experiência aplicada</h3>
+        <ul>
+          <li><strong>[Ponto forte 1]</strong>[Resumo prático.]</li>
+          <li><strong>[Ponto forte 2]</strong>[Resumo prático.]</li>
+          <li><strong>[Ponto forte 3]</strong>[Resumo prático.]</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============================== ESCOPO ============================== -->
+  <section id="escopo" class="secao secao--clara secao--diferida" aria-labelledby="escopo-titulo">
+    <div class="container">
+      <p class="etiqueta">ESCOPO E ENTREGAS</p>
+      <h2 id="escopo-titulo" class="secao__titulo">[O que está incluído na consultoria]</h2>
+      <p class="secao__subtitulo">[Subtítulo curto de contexto.]</p>
+      <p class="secao__intro">
+        [Explicação direta de como o trabalho é conduzido e o que a empresa recebe ao longo do projeto.]
+      </p>
+
+      <div class="grade-cards-claros">
+        <article class="cartao-claro" data-reveal>
+          <h3>[Pilar ou entrega 01]</h3>
+          <p>[Descrição prática do que é analisado, estruturado ou implementado nesta frente.]</p>
+        </article>
+        <article class="cartao-claro" data-reveal>
+          <h3>[Pilar ou entrega 02]</h3>
+          <p>[Descrição prática do que é analisado, estruturado ou implementado nesta frente.]</p>
+        </article>
+        <article class="cartao-claro" data-reveal>
+          <h3>[Pilar ou entrega 03]</h3>
+          <p>[Descrição prática do que é analisado, estruturado ou implementado nesta frente.]</p>
+        </article>
+        <article class="cartao-claro" data-reveal>
+          <h3>[Pilar ou entrega 04]</h3>
+          <p>[Descrição prática do que é analisado, estruturado ou implementado nesta frente.]</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== PARA QUEM É ============================== -->
+  <section class="secao secao--escura secao--diferida" aria-labelledby="para-quem-titulo">
+    <div class="container conteudo-prosa">
+      <p class="etiqueta etiqueta--clara">QUANDO FAZ SENTIDO</p>
+      <h2 id="para-quem-titulo" class="secao__titulo secao__titulo--claro">
+        [Para quem este serviço foi pensado]
+      </h2>
+      <p class="secao__subtitulo secao__subtitulo--claro">[Cenários mais comuns.]</p>
+      <ul>
+        <li>[Cenário 1 em que o cliente precisa deste serviço.]</li>
+        <li>[Cenário 2 em que o cliente precisa deste serviço.]</li>
+        <li>[Cenário 3 em que o cliente precisa deste serviço.]</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============================== FAQ ============================== -->
+  <section id="faq" class="secao secao--clara secao--diferida" aria-labelledby="faq-titulo">
+    <div class="container">
+      <p class="etiqueta">DÚVIDAS FREQUENTES</p>
+      <h2 id="faq-titulo" class="secao__titulo">Perguntas comuns</h2>
+
+      <div class="faq-lista">
+        <details class="acordeon acordeon--claro">
+          <summary>[Pergunta frequente 1?]</summary>
+          <p>[Resposta direta e objetiva.]</p>
+        </details>
+        <details class="acordeon acordeon--claro">
+          <summary>[Pergunta frequente 2?]</summary>
+          <p>[Resposta direta e objetiva.]</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== CONTATO ============================== -->
+  <section id="contato" class="secao secao--contato secao--diferida" aria-labelledby="contato-titulo">
+    <div class="hero__sinal hero__sinal--contato" aria-hidden="true">
+      <svg viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+        <circle class="anel anel--1" cx="300" cy="300" r="120"/>
+        <circle class="anel anel--2" cx="300" cy="300" r="200"/>
+        <circle class="ponto" cx="300" cy="300" r="14"/>
+      </svg>
+    </div>
+    <div class="container contato__conteudo">
+      <p class="etiqueta etiqueta--contato">CONTATO</p>
+      <h2 id="contato-titulo" class="secao__titulo secao__titulo--contato">
+        Solicite um diagnóstico inicial
+      </h2>
+      <p class="secao__subtitulo secao__subtitulo--contato">
+        <b>Vamos avaliar o seu cenário:</b> envie a URL do seu site e os objetivos principais para receber uma proposta personalizada.
+      </p>
+
+      <div class="contato__acoes">
+        <a href="https://wa.me/5551995383247?text=Oi%20Gustavo%2C%20vim%20pelo%20seu%20site%20e%20quero%20falar%20sobre%20SEO%2FGEO"
+           class="botao botao--principal" target="_blank" rel="noopener">
+          Falar no WhatsApp
+        </a>
+        <a href="mailto:gustavors.me@gmail.com" class="botao botao--fantasma botao--fantasma-claro">
+          gustavors.me@gmail.com
+        </a>
+      </div>
+
+      <a class="contato__linkedin" href="https://www.linkedin.com/in/gustavors" target="_blank" rel="noopener">
+        linkedin.com/in/gustavors ↗
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============================== FOOTER ============================== -->
+<footer class="rodape">
+  <div class="container rodape__linha">
+    <p>© <span id="ano"></span> Gustavo Rodrigues da Silva · Especialista em SEO e GEO multicanal</p>
+    <a href="#">Voltar ao topo ↑</a>
+  </div>
+</footer>
+
+<script src="/js/script.js"></script>
+</body>
+</html>

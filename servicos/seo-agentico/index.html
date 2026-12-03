@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="text-scale" content="scale">
+
+<title>SEO Agêntico: Otimização para Agentes de IA | Gustavo Rodrigues</title>
+<meta name="description" content="Entenda o que é SEO Agêntico, veja como ele se soma ao SEO tradicional e ao GEO, e saiba como conduzo projetos técnicos para agentes autônomos de IA.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://gustavors.me/servicos/seo-agentico/">
+<meta name="author" content="Gustavo Rodrigues da Silva">
+
+<!-- Open Graph / redes sociais -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="SEO Agêntico: Otimização para Agentes de IA | Gustavo Rodrigues">
+<meta property="og:description" content="Seu site legível, verificável e operável por agentes autônomos de IA. Arquitetura semântica, JSON-LD e gestão técnica.">
+<meta property="og:url" content="https://gustavors.me/servicos/seo-agentico/">
+<meta property="og:image" content="https://gustavors.me/images/gustavo-foto.jpg">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" type="image/svg+xml" href="../../images/favicon.svg">
+
+<!-- Tipografia editorial -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="../../css/style.css">
+
+<script type="speculationrules">
+{
+  "prefetch": [
+    {
+      "tag": "site-prefetch",
+      "where": {
+        "and": [
+          { "href_matches": "/*" },
+          { "not": { "selector_matches": ".do-not-prerender" } },
+          { "not": { "selector_matches": "[rel~=nofollow]" } }
+        ]
+      },
+      "eagerness": "eager"
+    }
+  ],
+  "prerender": [
+    {
+      "tag": "site-prerender",
+      "where": {
+        "and": [
+          { "href_matches": "/*" },
+          { "not": { "selector_matches": ".do-not-prerender" } },
+          { "not": { "selector_matches": "[rel~=nofollow]" } }
+        ]
+      },
+      "eagerness": "moderate"
+    }
+  ]
+}
+</script>
+
+<!-- Dados estruturados (JSON-LD) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "@id": "https://gustavors.me/servicos/seo-agentico/#service",
+      "name": "Consultoria em SEO Agêntico",
+      "serviceType": "SEO Agêntico e Arquitetura para Agentes Autônomos de IA",
+      "description": "Preparação técnica, semântica e interativa de sites para descoberta, verificação de dados e execução segura de fluxos por agentes autônomos de IA.",
+      "url": "https://gustavors.me/servicos/seo-agentico/",
+      "provider": {
+        "@type": "Person",
+        "@id": "https://gustavors.me/#person",
+        "name": "Gustavo Rodrigues da Silva",
+        "url": "https://gustavors.me/"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Brasil"
+        },
+        {
+          "@type": "Country",
+          "name": "Portugal"
+        },
+        {
+          "@type": "Country",
+          "name": "United States"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://gustavors.me/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Serviços",
+          "item": "https://gustavors.me/servicos/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "SEO Agêntico",
+          "item": "https://gustavors.me/servicos/seo-agentico/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "O que é SEO Agêntico em uma frase simples?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "É deixar a estrutura técnica, os dados e os formulários do seu site prontos para que agentes autônomos de IA consigam ler ofertas e concluir tarefas pelo usuário sem erro."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Qual a relação entre SEO tradicional, GEO e SEO Agêntico?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Funcionam em sequência complementar: o SEO tradicional posiciona e atrai cliques; o GEO conquista citação nas respostas de IA; o SEO Agêntico garante leitura exata e execução de ações dentro do site."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Criar apenas um arquivo llms.txt já resolve?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. O llms.txt ajuda como mapa resumido, mas agentes dependem de HTML semântico, renderização limpa, schema.org consistente, regras claras no robots.txt e formulários acessíveis."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Preciso refazer meu site inteiro para aplicar SEO Agêntico?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Na grande maioria dos casos, não. Resolvemos a maior parte dos bloqueios ajustando renderização de trechos críticos, enriquecendo o JSON-LD e corrigindo a semântica dos fluxos principais em sprints enxutas."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<a class="pular-conteudo" href="#conteudo-principal">Pular para o conteúdo</a>
+
+<!-- ============================== HEADER ============================== -->
+<header class="cabecalho">
+  <div class="container cabecalho__linha">
+    <a href="../../" class="marca">
+      Gustavo<span class="marca__ponto">.</span>
+      <span class="marca__cargo">SEO · GEO · Growth</span>
+    </a>
+
+    <nav class="nav-principal" aria-label="Navegação principal">
+      <button
+        class="nav-toggle"
+        type="button"
+        popovertarget="nav-lista"
+        popovertargetaction="toggle"
+        aria-controls="nav-lista"
+      >
+        <svg class="nav-toggle__icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="4" y1="7" x2="20" y2="7"/>
+          <line x1="4" y1="12" x2="20" y2="12"/>
+          <line x1="4" y1="17" x2="20" y2="17"/>
+        </svg>
+        <span>Menu</span>
+      </button>
+
+      <ul id="nav-lista" class="nav-lista" popover="auto">
+        <li><a href="../../">Início</a></li>
+        <li>
+          <details class="nav-mega">
+            <summary>Serviços</summary>
+            <div class="nav-mega__painel">
+              <div>
+                <div class="nav-mega__cabecalho">
+                  <p class="nav-mega__grupo-titulo">Frentes de Consultoria</p>
+                  <a class="nav-mega__ver-todos" href="../">Visão geral →</a>
+                </div>
+                <ul class="nav-mega__lista">
+                  <li>
+                    <a class="nav-mega__item" href="../seo-estrategico/">
+                      <span class="nav-mega__icone" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M17 7h4v4"/></svg>
+                      </span>
+                      <span class="nav-mega__corpo">
+                        <span class="nav-mega__titulo">SEO Estratégico</span>
+                        <span class="nav-mega__desc">Arquitetura, auditoria técnica, migrações e conversão.</span>
+                      </span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="nav-mega__item" href="../geo/">
+                      <span class="nav-mega__icone" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3m-3.5-6.5-2.1 2.1M8.6 15.4l-2.1 2.1m0-11 2.1 2.1m6.8 6.8 2.1 2.1"/></svg>
+                      </span>
+                      <span class="nav-mega__corpo">
+                        <span class="nav-mega__titulo">GEO · Visibilidade em IA</span>
+                        <span class="nav-mega__desc">Presença e citação em ChatGPT, Gemini e Perplexity.</span>
+                      </span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="nav-mega__item" href="../estrategia-de-conteudo/">
+                      <span class="nav-mega__icone" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h10M4 18h14"/></svg>
+                      </span>
+                      <span class="nav-mega__corpo">
+                        <span class="nav-mega__titulo">Estratégia de Conteúdo</span>
+                        <span class="nav-mega__desc">Jornada de busca, intenção real e SEO programático.</span>
+                      </span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="nav-mega__item" href="../posicionamento-e-autoridade/">
+                      <span class="nav-mega__icone" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15 9 22 9 16.5 14 18.5 21 12 17 5.5 21 7.5 14 2 9 9 9"/></svg>
+                      </span>
+                      <span class="nav-mega__corpo">
+                        <span class="nav-mega__titulo">Posicionamento &amp; Autoridade</span>
+                        <span class="nav-mega__desc">Força de marca, imprensa, backlinks e CRO.</span>
+                      </span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="nav-mega__item" href="../seo-agentico/" aria-current="page">
+                      <span class="nav-mega__icone" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 9h6v6H9z"/></svg>
+                      </span>
+                      <span class="nav-mega__corpo">
+                        <span class="nav-mega__titulo">SEO Agêntico <span class="nav-mega__badge">Novo</span></span>
+                        <span class="nav-mega__desc">Sites legíveis e operáveis por agentes de IA.</span>
+                      </span>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+
+              <aside class="nav-mega__cta-card" aria-label="Diagnóstico estratégico">
+                <div>
+                  <p class="nav-mega__cta-kicker">Diagnóstico Inicial</p>
+                  <p class="nav-mega__cta-titulo">Não sabe por qual frente começar?</p>
+                  <p class="nav-mega__cta-texto">Envie a URL do projeto. Avalio gargalos técnicos, visibilidade em IA e onde está o retorno mais curto.</p>
+                </div>
+                <a class="nav-mega__cta-botao" href="#contato">Solicitar avaliação →</a>
+              </aside>
+            </div>
+          </details>
+        </li>
+        <li><a href="../seo-agentico/" aria-current="page">SEO Agêntico</a></li>
+        <li><a href="#contato" class="nav-cta">Contato</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo-principal">
+
+  <!-- ============================== HERO ============================== -->
+  <section id="topo" class="hero hero--interna">
+    <div class="hero__sinal" aria-hidden="true">
+      <svg viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+        <line class="eixo-sinal" x1="300" y1="20" x2="300" y2="580"/>
+        <line class="eixo-sinal" x1="20" y1="300" x2="580" y2="300"/>
+        <circle class="anel anel--1" cx="300" cy="300" r="115"/>
+        <circle class="anel anel--2" cx="300" cy="300" r="195"/>
+        <circle class="anel anel--3" cx="300" cy="300" r="275"/>
+        <g class="orbita-grupo orbita-grupo--1">
+          <circle class="ponto" cx="300" cy="105" r="6"/>
+          <circle class="ponto--laranja" cx="495" cy="300" r="5"/>
+        </g>
+        <circle class="ponto" cx="300" cy="300" r="11"/>
+      </svg>
+    </div>
+
+    <div class="container hero__grade">
+      <div class="hero__conteudo">
+        <nav class="breadcrumb" aria-label="Breadcrumbs">
+          <ol>
+            <li><a href="../../">Início</a></li>
+            <li><a href="../">Serviços</a></li>
+            <li><a href="./" aria-current="page">SEO Agêntico</a></li>
+          </ol>
+        </nav>
+
+        <p class="etiqueta etiqueta--clara">CONSULTORIA · SEO AGÊNTICO · ARQUITETURA ACIONÁVEL</p>
+        <h1 class="hero__titulo">SEO Agêntico: seu site pronto para agentes que <span class="acento-serif">agem pelo cliente</span>.</h1>
+        <p class="hero__chamada">Primeiro buscamos links. Depois respostas. Agora delegamos tarefas inteiras a agentes.</p>
+        <p class="hero__texto">Assistentes autônomos já abrem abas, comparam fichas técnicas, validam preços e preenchem formulários em nome do comprador. Eu organizo código, semântica e jornadas para sua operação funcionar sem travas nesse fluxo.</p>
+
+        <div class="hero__acoes">
+          <a href="https://wa.me/5551995383247?text=Oi%20Gustavo%2C%20vim%20pelo%20seu%20site%20e%20quero%20falar%20sobre%20SEO%20Ag%C3%AAntico"
+             class="botao botao--principal" target="_blank" rel="noopener">
+            Conversar no WhatsApp
+          </a>
+          <a href="#escopo" class="botao botao--fantasma">Ver escopo e entregas</a>
+        </div>
+      </div>
+
+      <aside class="diagrama-card" aria-label="Diagrama de execução segura por agente autônomo">
+        <svg viewBox="0 0 340 230" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="svg-ag-t">
+          <title id="svg-ag-t">Agente de IA lendo grafo JSON-LD e concluindo ação em interface semântica</title>
+          <path class="fluxo-traco" d="M72 115 L142 68 M72 115 L142 162" stroke="#F6B733" stroke-width="1.5"/>
+          <path class="fluxo-traco" d="M214 68 L272 115 M214 162 L272 115" stroke="#F25C24" stroke-width="1.6"/>
+          <rect x="14" y="93" width="66" height="44" rx="8" fill="#F6B733"/>
+          <text x="47" y="113" text-anchor="middle" fill="#1E1610" font-family="Bricolage Grotesque, sans-serif" font-weight="800" font-size="9.5">AGENTE</text>
+          <text x="47" y="126" text-anchor="middle" fill="#1E1610" font-family="IBM Plex Mono, monospace" font-size="8">IA</text>
+          <rect x="134" y="48" width="88" height="36" rx="6" fill="#1E1610" stroke="#F6B733" stroke-opacity="0.7"/>
+          <text x="178" y="70" text-anchor="middle" fill="#FBF4E6" font-family="IBM Plex Mono, monospace" font-size="9">JSON-LD @graph</text>
+          <rect x="134" y="146" width="88" height="36" rx="6" fill="#1E1610" stroke="#FBF4E6" stroke-opacity="0.4"/>
+          <text x="178" y="168" text-anchor="middle" fill="#FBF4E6" font-family="IBM Plex Mono, monospace" font-size="9">HTML + WebMCP</text>
+          <circle cx="288" cy="115" r="32" fill="#F25C24"/>
+          <text x="288" y="113" text-anchor="middle" fill="#1E1610" font-family="Bricolage Grotesque, sans-serif" font-weight="800" font-size="10">AÇÃO</text>
+          <text x="288" y="126" text-anchor="middle" fill="#1E1610" font-family="IBM Plex Mono, monospace" font-size="8">CONCLUÍDA</text>
+        </svg>
+        <p class="diagrama-card__legenda">Semântica explícita e controles previsíveis evitam que o agente abandone seu site.</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============================== DEFINIÇÃO ============================== -->
+  <section id="o-que-e" class="secao secao--clara" aria-labelledby="oque-titulo">
+    <div class="container conteudo-prosa">
+      <p class="etiqueta">DEFINIÇÃO DIRETA</p>
+      <h2 id="oque-titulo" class="secao__titulo">O que é SEO Agêntico, sem jargão desnecessário.</h2>
+      <p class="secao__subtitulo">É preparar o seu site para ser lido, conferido e operado por agentes de IA sem quebrar no meio do caminho.</p>
+      <p>
+        <strong>SEO Agêntico</strong> é a evolução prática do SEO técnico voltada para softwares autônomos que navegam na web pelo usuário. Em vez de olhar apenas se uma página aparece no Google, garantimos que um agente consiga extrair dados exatos e concluir uma tarefa real dentro do seu domínio.
+      </p>
+      <p>
+        Pense em um comprador pedindo ao seu assistente: "compare três fornecedores, confirme se atendem o Brasil e peça uma proposta". Se o preço depende de três modais em JavaScript ou o formulário não tem rótulos semânticos claros, o agente falha e avança para o concorrente.
+      </p>
+      <blockquote class="nota-editorial">
+        "Subir um arquivo llms.txt achando que resolveu o SEO Agêntico é como colar placa bilíngue na porta de uma loja trancada."
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- ============================== COMPARATIVO ============================== -->
+  <section id="comparativo" class="secao secao--papel secao--diferida" aria-labelledby="comparativo-titulo">
+    <div class="container">
+      <p class="etiqueta">CAMADAS COMPLEMENTARES</p>
+      <h2 id="comparativo-titulo" class="secao__titulo">SEO Tradicional, GEO e SEO Agêntico lado a lado.</h2>
+      <p class="secao__subtitulo">Não são caixas rivais. São três modos de atuação sobre o mesmo ativo digital.</p>
+
+      <div class="tabela-wrap">
+        <table class="tabela-comparativa">
+          <caption>Formas complementares de atuação entre SEO Tradicional, GEO e SEO Agêntico.</caption>
+          <thead>
+            <tr>
+              <th scope="col">Critério</th>
+              <th scope="col">SEO Tradicional</th>
+              <th scope="col">GEO (Visibilidade em IA)</th>
+              <th scope="col">SEO Agêntico</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Quem consome</th>
+              <td>Crawlers clássicos e pessoas escolhendo links na página de busca.</td>
+              <td>Modelos generativos montando sínteses e recomendações (ChatGPT, Gemini, Perplexity).</td>
+              <td>Agentes autônomos que abrem páginas, validam condições e executam ações.</td>
+            </tr>
+            <tr>
+              <th scope="row">Papel no funil</th>
+              <td>Gerar descoberta, posicionamento competitivo e visitas qualificadas.</td>
+              <td>Garantir que a marca entre na consideração e seja citada com fidelidade.</td>
+              <td>Permitir verificação técnica e EXECUÇÃO de busca interna, cotação ou compra.</td>
+            </tr>
+            <tr>
+              <th scope="row">Foco técnico</th>
+              <td>Indexação, performance, arquitetura da informação, conteúdo e backlinks.</td>
+              <td>Entidades claras, autoridade tópica, provas verificáveis e reputação externa.</td>
+              <td>DOM semântico, grafo JSON-LD (@graph), governança de bots, formulários limpos e WebMCP.</td>
+            </tr>
+            <tr>
+              <th scope="row">Indicador prático</th>
+              <td>Impressões, posições, cliques orgânicos e leads gerados.</td>
+              <td>Frequência e precisão das menções nas respostas de IA.</td>
+              <td>Taxa de sucesso na leitura de ofertas e conclusão de fluxos sem erro.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+  <!-- ============================== PROCESSO ============================== -->
+  <section class="secao secao--clara secao--diferida" aria-labelledby="processo-titulo">
+    <div class="container">
+      <p class="etiqueta">ETAPAS DO PROJETO</p>
+      <h2 id="processo-titulo" class="secao__titulo">Do levantamento inicial ao impacto em produção.</h2>
+      <p class="secao__subtitulo">Engenharia de busca, acessibilidade e testes reais organizados em sprints.</p>
+
+      <div class="grade-processo">
+        <div class="processo-card">
+          <span class="processo-card__num">01</span>
+          <p class="processo-card__titulo">Auditoria de leitura por agentes</p>
+          <p class="processo-card__texto">Inspeciono o site com Screaming Frog e agentes reais de navegação para detectar bloqueios de renderização, dados invisíveis no HTML inicial, regras conflitantes de bots e falhas de formulário.</p>
+        </div>
+        <div class="processo-card">
+          <span class="processo-card__num">02</span>
+          <p class="processo-card__titulo">Backlog técnico priorizado</p>
+          <p class="processo-card__texto">Ordeno as entregas pelo impacto comercial: modelagem JSON-LD em grafo, llms.txt, limpeza de DOM, rotulagem acessível de inputs e preparação declarativa (WebMCP).</p>
+        </div>
+        <div class="processo-card">
+          <span class="processo-card__num">03</span>
+          <p class="processo-card__titulo">Especificação junto à engenharia</p>
+          <p class="processo-card__texto">Entrego documentação enxuta para dev e produto, sem pedir reescrita irreal da plataforma. Valido cada ajuste em ambiente de homologação.</p>
+        </div>
+        <div class="processo-card">
+          <span class="processo-card__num">04</span>
+          <p class="processo-card__titulo">Monitoramento contínuo</p>
+          <p class="processo-card__texto">Mantenho testes automatizados com agentes para vigiar regressões a cada deploy, cruzando logs, Search Console e conversões no GA4.</p>
+        </div>
+      </div>
+
+      <p class="etiqueta etiqueta--ferramentas">STACK &amp; FERRAMENTAS</p>
+      <ul class="ferramentas-lista" aria-label="Ferramentas utilizadas">
+        <li>Screaming Frog</li>
+        <li>Google Search Console</li>
+        <li>Google Analytics 4</li>
+        <li>Agentes de IA</li>
+        <li>Semrush</li>
+        <li>SE Ranking</li>
+        <li>Clarity</li>
+        <li>Hotjar</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============================== EXPERIÊNCIA ============================== -->
+  <section id="experiencia" class="secao secao--papel secao--diferida" aria-labelledby="experiencia-titulo">
+    <div class="container experiencia-grade">
+      <div class="conteudo-prosa">
+        <p class="etiqueta">MEU PAPEL NA CONDUÇÃO</p>
+        <h2 id="experiencia-titulo" class="secao__titulo">O que faço como consultor liderando um projeto de SEO Agêntico.</h2>
+        <p>Meu trabalho aqui não é vender futurismo. Como estrategista e gestor de SEO, atuo traduzindo exigências novas de leitura por máquinas em tarefas simples e rentáveis para o seu time de engenharia, UX e produto.</p>
+        <p>Conecto três repertórios que raramente sentam juntos: vinte anos desenhando interfaces e HTML limpo, quase oito anos depurando indexação e CRO, e a rotina prática construindo fluxos com agentes de IA.</p>
+        <p>Depois de passar por operações exigentes ligadas a marcas como Estácio, Piracanjuba, Axia Energia, Veloe e Stara Máquinas Agrícolas, sei exatamente o que sobrevive em produção. A melhor parte do SEO Agêntico é o efeito colateral imediato: um site previsível para um agente fica mais rápido, acessível e claro para o cliente humano.</p>
+        <blockquote class="nota-editorial">
+          "Acessibilidade, UX limpa e SEO Agêntico resolvem o mesmo problema por ângulos diferentes: eliminar ambiguidade entre intenção e resposta."
+        </blockquote>
+      </div>
+
+      <aside class="painel-experiencia" aria-label="Responsabilidades que assumo">
+        <h3>Responsabilidades que assumo</h3>
+        <ul>
+          <li>
+            <strong>Governança de acesso</strong>
+            Definição clara de quem pode rastrear o quê em robots.txt, sitemap.xml e llms.txt.
+          </li>
+          <li>
+            <strong>Modelagem de Grafo (@graph)</strong>
+            Conexão sem ambiguidade entre marca, serviços, preços, prazos, estoque e FAQs.
+          </li>
+          <li>
+            <strong>Jornadas sem armadilhas</strong>
+            Revisão de buscas internas, filtros e formulários para não quebrar fora do mouse.
+          </li>
+          <li>
+            <strong>Validação pré e pós-deploy</strong>
+            Baterias práticas garantindo que atualizações de front-end não apaguem dados críticos.
+          </li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============================== ESCOPO ============================== -->
+  <section id="escopo" class="secao secao--clara secao--diferida" aria-labelledby="escopo-titulo">
+    <div class="container">
+      <p class="etiqueta">ESCOPO E ENTREGAS</p>
+      <h2 id="escopo-titulo" class="secao__titulo">Entregáveis da consultoria em SEO Agêntico.</h2>
+      <p class="secao__subtitulo">Base técnica, camada semântica e fluxos prontos para conversão.</p>
+      <p class="secao__intro">Estruturo o projeto sobre os ativos que você já possui, aproveitando cada sprint para fortalecer também o SEO clássico e o GEO.</p>
+
+      <div class="grade-cards-claros">
+        <article class="cartao-claro" data-reveal>
+          <h3>01 · Rastreamento e renderização previsível</h3>
+          <p>Diagnóstico de dependência de JavaScript no cliente, hidratação, status HTTP, canonicals e sinalização dedicada para crawlers e agentes.</p>
+        </article>
+        <article class="cartao-claro" data-reveal>
+          <h3>02 · Arquitetura JSON-LD conectada</h3>
+          <p>Especificação completa de dados estruturados em grafo para produtos, planos, serviços, áreas atendidas e credenciais da organização.</p>
+        </article>
+        <article class="cartao-claro" data-reveal>
+          <h3>03 · Formulários e ações prontas (WebMCP)</h3>
+          <p>Adequação semântica de controles interativos, estados de erro e atributos declarativos para que agentes consultem e acionem fluxos com segurança.</p>
+        </article>
+        <article class="cartao-claro" data-reveal>
+          <h3>04 · Rotina de testes e CRO</h3>
+          <p>Cruzamento de gravações humanas (Clarity e Hotjar) com simulações agênticas para destravar conversão em todos os pontos de contato.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== COORDENAÇÃO ============================== -->
+  <section class="secao secao--papel secao--diferida" aria-labelledby="coordenacao-titulo">
+    <div class="container">
+      <p class="etiqueta">GESTÃO &amp; EXECUÇÃO</p>
+      <h2 id="coordenacao-titulo" class="secao__titulo">Gestão técnica sem travar o roadmap do produto.</h2>
+      <div class="secao__texto">
+        <p>Times de tecnologia têm metas apertadas e pouca paciência para recomendações vagas. Organizo tudo em pacotes pequenos, justifico o ganho de negócio de cada item e acompanho o refinamento técnico.</p>
+        <p>Quando analisamos sessões no Clarity, no Hotjar e no GA4, usamos uma regra prática: onde uma pessoa hesita por falta de informação clara, um software autônomo também empaca.</p>
+        <p>Automações com IA entram no meu fluxo para testar dezenas de páginas e validar schemas rapidamente, mantendo o julgamento estratégico sob responsabilidade humana.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== CENÁRIOS ============================== -->
+  <section class="secao secao--escura secao--diferida" aria-labelledby="quando-titulo">
+    <div class="container conteudo-prosa">
+      <p class="etiqueta etiqueta--clara">ONDE GERA VANTAGEM</p>
+      <h2 id="quando-titulo" class="secao__titulo secao__titulo--claro">Operações que saem na frente com SEO Agêntico.</h2>
+      <p class="secao__subtitulo secao__subtitulo--claro">Quanto mais comparável ou técnica for a compra, maior o impacto.</p>
+      <p>Preparar o domínio cedo cria barreira competitiva difícil de copiar da noite para o dia:</p>
+      <ul>
+        <li><strong>E-commerces e catálogos técnicos:</strong> fichas de produto, variações, prazos e políticas lidas sem erro de interpretação.</li>
+        <li><strong>SaaS, B2B e serviços consultivos:</strong> planos, integrações, escopos e formulários de diagnóstico prontos para triagem assistida por IA.</li>
+        <li><strong>Portais e plataformas ricas em JavaScript:</strong> garantia de que dados críticos estejam acessíveis na camada semântica sem sacrificar a interface.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============================== RELACIONADOS ============================== -->
+  <section class="secao secao--clara secao--diferida" aria-labelledby="relacionados-titulo">
+    <div class="container">
+      <p class="etiqueta"> INTEGRAÇÃO</p>
+      <h2 id="relacionados-titulo" class="secao__titulo">Frentes que caminham junto com este escopo.</h2>
+      <div class="grade-relacionados">
+        <article class="cartao-claro">
+          <h3><a class="card-link" href="../geo/">GEO: visibilidade em IA</a></h3>
+          <p>Garanta que sua marca seja recomendada na conversa antes mesmo de o agente abrir seu site.</p>
+          <span class="cartao-claro__cta" aria-hidden="true">Explorar GEO →</span>
+        </article>
+        <article class="cartao-claro">
+          <h3><a class="card-link" href="../seo-estrategico/">SEO estratégico</a></h3>
+          <p>Consolide indexação, velocidade e hierarquia de páginas que sustentam toda leitura técnica.</p>
+          <span class="cartao-claro__cta" aria-hidden="true">Explorar SEO estratégico →</span>
+        </article>
+        <article class="cartao-claro">
+          <h3><a class="card-link" href="../estrategia-de-conteudo/">Estratégia de conteúdo</a></h3>
+          <p>Organize tabelas, especificações e documentação direta para humanos e máquinas.</p>
+          <span class="cartao-claro__cta" aria-hidden="true">Explorar Conteúdo →</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== FAQ ============================== -->
+  <section id="faq" class="secao secao--clara secao--diferida" aria-labelledby="faq-titulo">
+    <div class="container">
+      <p class="etiqueta">DÚVIDAS FREQUENTES</p>
+      <h2 id="faq-titulo" class="secao__titulo">Perguntas diretas sobre SEO Agêntico</h2>
+
+      <div class="faq-lista">
+        <details class="acordeon acordeon--claro">
+          <summary>O que é SEO Agêntico em uma frase simples?</summary>
+          <p>É deixar a estrutura técnica, os dados e os formulários do seu site prontos para que agentes autônomos de IA consigam ler ofertas e concluir tarefas pelo usuário sem erro.</p>
+        </details>
+        <details class="acordeon acordeon--claro">
+          <summary>Qual a relação entre SEO tradicional, GEO e SEO Agêntico?</summary>
+          <p>Funcionam em sequência complementar: o SEO tradicional posiciona e atrai cliques; o GEO conquista citação nas respostas de IA; o SEO Agêntico garante leitura exata e execução de ações dentro do site.</p>
+        </details>
+        <details class="acordeon acordeon--claro">
+          <summary>Criar apenas um arquivo llms.txt já resolve?</summary>
+          <p>Não. O llms.txt ajuda como mapa resumido, mas agentes dependem de HTML semântico, renderização limpa, schema.org consistente, regras claras no robots.txt e formulários acessíveis.</p>
+        </details>
+        <details class="acordeon acordeon--claro">
+          <summary>Preciso refazer meu site inteiro para aplicar SEO Agêntico?</summary>
+          <p>Na grande maioria dos casos, não. Resolvemos a maior parte dos bloqueios ajustando renderização de trechos críticos, enriquecendo o JSON-LD e corrigindo a semântica dos fluxos principais em sprints enxutas.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== CONTATO ============================== -->
+  <section id="contato" class="secao secao--contato secao--diferida" aria-labelledby="contato-titulo">
+    <div class="hero__sinal hero__sinal--contato" aria-hidden="true">
+      <svg viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+        <circle class="anel anel--1" cx="300" cy="300" r="120"/>
+        <circle class="anel anel--2" cx="300" cy="300" r="200"/>
+        <circle class="ponto" cx="300" cy="300" r="14"/>
+      </svg>
+    </div>
+    <div class="container contato__conteudo">
+      <p class="etiqueta etiqueta--contato">CONTATO DIRETO</p>
+      <h2 id="contato-titulo" class="secao__titulo secao__titulo--contato">
+        Descubra onde seu site trava na leitura por agentes e IAs.
+      </h2>
+      <p class="secao__subtitulo secao__subtitulo--contato">
+        Envie a URL do projeto para receber uma avaliação técnica inicial e prioridades claras.
+      </p>
+
+      <div class="contato__acoes">
+        <a href="https://wa.me/5551995383247?text=Oi%20Gustavo%2C%20vim%20pelo%20seu%20site%20e%20quero%20falar%20sobre%20SEO%20Ag%C3%AAntico"
+           class="botao botao--principal" target="_blank" rel="noopener">
+          Falar no WhatsApp
+        </a>
+        <a href="mailto:gustavors.me@gmail.com" class="botao botao--fantasma botao--fantasma-claro">
+          gustavors.me@gmail.com
+        </a>
+      </div>
+
+      <a class="contato__linkedin" href="https://www.linkedin.com/in/gustavors" target="_blank" rel="noopener">
+        linkedin.com/in/gustavors ↗
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============================== FOOTER ============================== -->
+<footer class="rodape">
+  <div class="container rodape__linha">
+    <p>© <span id="ano"></span> Gustavo Rodrigues da Silva · Estratégia e Gestão em SEO, GEO e Growth</p>
+    <a href="#topo">Voltar ao topo ↑</a>
+  </div>
+</footer>
+
+<script src="../../js/script.js"></script>
+</body>
+</html>
