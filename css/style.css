@@ -1770,6 +1770,35 @@
     margin: 0;
   }
 
+  .artigo-visual {
+    margin: 2.25rem 0;
+    padding: 1.5rem;
+    background: var(--tinta);
+    color: var(--areia);
+    border: 1px solid rgba(246, 183, 51, 0.28);
+    border-radius: var(--raio);
+    box-shadow: var(--sombra-card);
+  }
+
+  .artigo-visual svg {
+    inline-size: 100%;
+    block-size: auto;
+  }
+
+  .artigo-visual figcaption {
+    margin-block-start: 0.9rem;
+    padding-block-start: 0.75rem;
+    border-block-start: 1px solid rgba(246, 183, 51, 0.18);
+    font-family: var(--fonte-mono);
+    font-size: 0.76rem;
+    line-height: 1.45;
+    color: var(--texto-claro-suave);
+  }
+
+  .artigo-corpo .tabela-wrap {
+    margin-block: 1.85rem;
+  }
+
   /* ============================== CONTATO & FOOTER ============================== */
 
   .secao--contato {

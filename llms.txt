@@ -20,6 +20,7 @@ Com cerca de 20 anos de atuação em design, comunicação e produção digital 
 ## Artigos e Análises
 
 - [Artigos sobre SEO, GEO, SEO Agêntico e Growth](https://gustavors.me/artigos/): Publicações e análises técnicas de operação.
+- [O colapso das métricas antigas e a chegada da internet agêntica em 2027](https://gustavors.me/artigos/colapso-metricas-antigas-internet-agentica-2027/): Por que o modelo baseado em pageviews e posição média está colapsando, o que significam as duas frentes do SEO Agêntico e como preparar sites no Brasil para 2027.
 - [SEO, GEO e SEO Agêntico na prática: o que muda na gestão e o que é só barulho](https://gustavors.me/artigos/seo-geo-e-seo-agentico-na-pratica/): Análise direta sobre como integrar SEO técnico, GEO e SEO Agêntico no backlog da empresa com foco em priorização, gestão de time e conversão.
 
 ## Metodologia e Gestão de Projetos
