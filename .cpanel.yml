@@ -2,4 +2,4 @@
 deployment:
   tasks:
     - export DEPLOYPATH=/home/gustavors/public_html/
-    - /bin/cp -R * $DEPLOYPATH
+    - /bin/cp -R index.html css js images servicos artigos admin sitemap.xml llms.txt robots.txt googlec79f05e25b003c94.html $DEPLOYPATH

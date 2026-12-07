@@ -1,21 +1,26 @@
 # Gustavo Rodrigues da Silva (gustavors.me)
 
-> Estrategista e Manager de SEO, GEO (Generative Engine Optimization), SEO Agêntico e Growth, baseado em São Leopoldo (RS), Brasil. Consultoria independente e remota (pt-BR e en-US) para empresas no Brasil, em Portugal e nos Estados Unidos que buscam transformar visibilidade orgânica em tráfego qualificado, autoridade de marca e conversão (CRO) em buscadores, respostas de IA generativa e jornadas operadas por agentes autônomos.
+> Estrategista e Gestor de SEO, GEO (Generative Engine Optimization), SEO Agêntico e Growth, baseado em São Leopoldo (RS), Brasil. Consultoria independente e remota (pt-BR e en-US) para empresas no Brasil, em Portugal e nos Estados Unidos que buscam transformar visibilidade orgânica em tráfego qualificado, autoridade de marca e conversão (CRO) em buscadores, respostas de IA generativa e jornadas operadas por agentes autônomos.
 
 Com cerca de 20 anos de atuação em design, comunicação e produção digital e quase 8 anos dedicados a SEO técnico, growth e coordenação de projetos, atuo na interseção entre tecnologia, conteúdo, análise de comportamento do usuário e automações com IA e agentes.
 
 ## Home
 
-- [Gustavo Rodrigues da Silva | Estrategista de SEO e GEO focado em Growth](https://gustavors.me/): Página principal com visão geral da consultoria em SEO estratégico, GEO, SEO Agêntico, metodologia em quatro etapas, marcas atendidas, trajetória profissional e canais de contato.
+- [Gustavo Rodrigues da Silva | Estrategista e Gestor de SEO, GEO e Growth](https://gustavors.me/): Página principal com visão geral da consultoria em SEO estratégico, GEO, SEO Agêntico, metodologia em quatro etapas, marcas atendidas, trajetória profissional e canais de contato.
 
 ## Serviços
 
-- [Serviços de SEO, GEO, SEO Agêntico e Growth | Gustavo Rodrigues](https://gustavors.me/servicos/): Catálogo completo das cinco frentes de consultoria estratégica e técnica, com escopo modular, atuação hands-on junto a times internos e foco em receita orgânica.
-- [Consultoria em SEO Estratégico e Técnico | Gustavo Rodrigues](https://gustavors.me/servicos/seo-estrategico/): Auditoria técnica profunda, arquitetura da informação, Core Web Vitals, JavaScript rendering, migrações de domínio ou plataforma sem perda de tráfego, SEO para e-commerce, SEO local, pesquisa e priorização de palavras-chave, link building e alinhamento com mídia paga, redes sociais e CRO.
-- [GEO, Visibilidade em IA e Buscas Generativas | Gustavo Rodrigues](https://gustavors.me/servicos/geo/): Diagnóstico e posicionamento de marca para citações e recomendações em ChatGPT, Gemini, Google AI Mode, Claude e Perplexity, unindo autoridade tópica, modelagem de entidades, dados estruturados (schema.org), arquivos llms.txt, estratégia multicanal e monitoramento contínuo com agentes de IA.
-- [Estratégia de Conteúdo para SEO e GEO | Gustavo Rodrigues](https://gustavors.me/servicos/estrategia-de-conteudo/): Auditoria de acervo para eliminar canibalização, pesquisa de intenção de busca, planejamento editorial por clusters e etapa da jornada, briefings orientados a conversão, reotimização de páginas existentes, SEO programático em escala e produção assistida por IA sem perda de profundidade editorial.
-- [Posicionamento e Autoridade de Marca em SEO e IA | Gustavo Rodrigues](https://gustavors.me/servicos/posicionamento-e-autoridade/): Diagnóstico de presença e percepção digital, estratégia de autoridade tópica e de domínio, priorização de canais externos (imprensa, parcerias, backlinks qualitativos) e testes de growth e CRO conectados à experiência real de navegação.
-- [SEO Agêntico, Otimização para Agentes de IA | Gustavo Rodrigues](https://gustavors.me/servicos/seo-agentico/): Preparação técnica e semântica de sites, catálogos e fluxos de conversão para descoberta, leitura e execução segura por agentes autônomos de IA, cobrindo governança de crawlers (robots.txt, llms.txt, sitemap.xml), JSON-LD em grafo (@graph), HTML semântico, formulários acionáveis, WebMCP e monitoramento automatizado.
+- [Serviços de SEO, GEO, SEO Agêntico e Growth | Gustavo Rodrigues](https://gustavors.me/servicos/): Catálogo completo das frentes de consultoria estratégica e técnica, com diagnóstico, priorização de backlog e gestão junto a times internos.
+- [Consultoria em SEO Estratégico e Técnico | Gustavo Rodrigues](https://gustavors.me/servicos/seo-estrategico/): Auditoria técnica acionável, arquitetura da informação, Core Web Vitals, migrações de plataforma, SEO para e-commerce e alinhamento com CRO e mídia paga.
+- [GEO: Visibilidade em IA e Buscas Generativas | Gustavo Rodrigues](https://gustavors.me/servicos/geo/): Diagnóstico de presença em LLMs, modelagem de entidades, schema.org, adequação editorial para síntese generativa, llms.txt e monitoramento recorrente.
+- [Estratégia de Conteúdo para SEO e GEO | Gustavo Rodrigues](https://gustavors.me/servicos/estrategia-de-conteudo/): Auditoria de conteúdo existente, mapeamento por intenção de busca, briefings orientados a conversão, coordenação editorial e SEO programático com curadoria.
+- [Posicionamento, Autoridade de Marca e CRO | Gustavo Rodrigues](https://gustavors.me/servicos/posicionamento-e-autoridade/): Diagnóstico de percepção digital, autoridade tópica e de domínio, imprensa, parcerias editoriais, backlinks e experimentação de CRO.
+- [SEO Agêntico: Otimização para Agentes de IA | Gustavo Rodrigues](https://gustavors.me/servicos/seo-agentico/): Preparação técnica, semântica e interativa de sites para descoberta, verificação de dados e execução segura de fluxos por agentes autônomos de IA.
+
+## Artigos e Análises
+
+- [Artigos sobre SEO, GEO, SEO Agêntico e Growth](https://gustavors.me/artigos/): Publicações e análises técnicas de operação.
+- [SEO, GEO e SEO Agêntico na prática: o que muda na gestão e o que é só barulho](https://gustavors.me/artigos/seo-geo-e-seo-agentico-na-pratica/): Análise direta sobre como integrar SEO técnico, GEO e SEO Agêntico no backlog da empresa com foco em priorização, gestão de time e conversão.
 
 ## Metodologia e Gestão de Projetos
 
@@ -32,12 +37,6 @@ Cada projeto é conduzido como um ciclo estruturado de gestão de produto, com e
 - **Pesquisa, Concorrência e Posicionamento:** Semrush, SE Ranking, SimilarSites.
 - **Analytics, UX e CRO:** Google Analytics 4 (GA4), Microsoft Clarity, Hotjar.
 - **IA, Semântica e Automação:** Agentes de IA customizados, automações inteligentes de monitoramento e auditoria, JSON-LD (`schema.org`), `llms.txt`, HTML semântico e padrões WebMCP.
-
-## Experiência e Marcas Atendidas
-
-- **Trajetória:** cerca de 20 anos em design, comunicação e produção digital; quase 8 anos dedicados a SEO técnico, growth hacking, CRO e gestão de equipes multidisciplinares em agências, startups e consultorias.
-- **Projetos e clientes de destaque:** atuação em operações de grande porte e setores variados, incluindo Estácio, Piracanjuba, Axia Energia, Veloe e Stara Máquinas Agrícolas.
-- **Formatos de site atendidos:** sites institucionais, serviços B2B e B2C, grandes e-commerces, portais de notícias e operações locais.
 
 ## Contato e Canais Oficiais
 

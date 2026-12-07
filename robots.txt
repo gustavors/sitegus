@@ -1,5 +1,8 @@
 User-agent: *
 Allow: /
+Disallow: /admin/
+Disallow: /content/
+Disallow: /scripts/
 Disallow: /_templates/
 
 Sitemap: https://gustavors.me/sitemap.xml

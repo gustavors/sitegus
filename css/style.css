@@ -1671,6 +1671,105 @@
     border-block-end: 0;
   }
 
+  /* ============================== ARTIGOS & BLOG EDITORIAL ============================== */
+
+  .grade-artigos {
+    margin-block-start: 2.25rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+    gap: 1.5rem;
+  }
+
+  .cartao-artigo {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+
+  .artigo-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.65rem;
+    font-family: var(--fonte-mono);
+    font-size: 0.76rem;
+    letter-spacing: 0.04em;
+    color: var(--texto-escuro-suave);
+    margin-block-end: 0.65rem;
+  }
+
+  .hero .artigo-meta {
+    color: var(--texto-claro-suave);
+    margin-block-start: 1.25rem;
+    margin-block-end: 0;
+  }
+
+  .artigo-corpo {
+    max-inline-size: 66ch;
+  }
+
+  .artigo-corpo h2 {
+    font-size: clamp(1.45rem, 1.2rem + 1.1vw, 1.95rem);
+    margin-block: 2.4rem 0.75rem;
+  }
+
+  .artigo-corpo h2:first-child {
+    margin-block-start: 0;
+  }
+
+  .artigo-corpo h3 {
+    font-size: 1.22rem;
+    margin-block: 1.8rem 0.55rem;
+  }
+
+  .artigo-corpo ul,
+  .artigo-corpo ol {
+    margin: 0.85rem 0 1.35rem;
+    padding-inline-start: 1.3rem;
+  }
+
+  .artigo-corpo li {
+    margin-block-end: 0.5rem;
+  }
+
+  .artigo-corpo blockquote {
+    margin-block: 1.65rem;
+    margin-inline: 0;
+    padding: 1.15rem 1.35rem;
+    background: #fff;
+    border-inline-start: 3px solid var(--laranja);
+    border-radius: 0 var(--raio-sm) var(--raio-sm) 0;
+    box-shadow: var(--sombra-card);
+    font-family: var(--fonte-editorial);
+    font-style: italic;
+    font-size: 1.22rem;
+    line-height: 1.42;
+    color: var(--tinta);
+  }
+
+  .artigo-autor {
+    margin-block-start: 3rem;
+    padding: 1.5rem;
+    background: var(--areia-papel);
+    border: 1px solid var(--areia-linha-forte);
+    border-radius: var(--raio);
+    max-inline-size: 66ch;
+  }
+
+  .artigo-autor strong {
+    display: block;
+    font-family: var(--fonte-display);
+    font-size: 1.08rem;
+    margin-block-end: 0.3rem;
+  }
+
+  .artigo-autor p {
+    font-size: 0.94rem;
+    color: var(--texto-escuro-suave);
+    margin: 0;
+  }
+
   /* ============================== CONTATO & FOOTER ============================== */
 
   .secao--contato {

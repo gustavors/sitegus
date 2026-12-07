@@ -1,0 +1,207 @@
+backend:
+  name: github
+  repo: gustavors/sitegus
+  branch: main
+  base_url: https://gustavors.me
+  auth_endpoint: admin/auth.php
+
+site_url: https://gustavors.me
+locale: pt
+
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+
+collections:
+  - name: "artigos"
+    label: "Artigos e Análises"
+    label_singular: "Artigo"
+    folder: "content/artigos"
+    create: true
+    slug: "{{slug}}"
+    extension: "md"
+    format: "yaml-frontmatter"
+    summary: "{{title}} ({{date}})"
+    sortable_fields: ["date", "title"]
+    fields:
+      - { label: "Título", name: "title", widget: "string" }
+      - { label: "Slug da URL (sem barras)", name: "slug", widget: "string", hint: "Ex.: auditoria-seo-para-ecommerce" }
+      - { label: "Data de Publicação", name: "date", widget: "datetime", format: "YYYY-MM-DD", date_format: "DD/MM/YYYY", time_format: false }
+      - { label: "Rascunho (ocultar do site)", name: "draft", widget: "boolean", default: false, required: false }
+      - { label: "Etiqueta Superior (Kicker)", name: "kicker", widget: "string", default: "ANÁLISE · ESTRATÉGIA & GESTÃO" }
+      - { label: "Subtítulo / Chamada", name: "chamada", widget: "string" }
+      - { label: "Meta Description (SEO)", name: "meta_desc", widget: "text" }
+      - { label: "Tempo de Leitura", name: "reading_time", widget: "string", default: "5 min de leitura", required: false }
+      - label: "Tags / Temas"
+        name: "tags"
+        widget: "list"
+        required: false
+        field: { label: "Tag", name: "tag", widget: "string" }
+      - label: "Perguntas Frequentes (gera FAQ visual + Schema FAQPage)"
+        name: "faqs"
+        widget: "list"
+        required: false
+        fields:
+          - { label: "Pergunta", name: "question", widget: "string" }
+          - { label: "Resposta", name: "answer", widget: "text" }
+      - { label: "Conteúdo do Artigo (Markdown)", name: "body", widget: "markdown" }
+
+  - name: "servicos"
+    label: "Páginas de Serviço"
+    label_singular: "Serviço"
+    folder: "content/servicos"
+    create: true
+    slug: "{{slug}}"
+    extension: "md"
+    format: "yaml-frontmatter"
+    summary: "{{ordem}} · {{breadcrumb_name}}"
+    sortable_fields: ["ordem", "breadcrumb_name"]
+    fields:
+      - { label: "Slug da URL", name: "slug", widget: "string", hint: "Ex.: auditoria-seo" }
+      - { label: "Ordem no Menu / Listagens", name: "ordem", widget: "number", default: 6, value_type: "int" }
+      - { label: "Rascunho", name: "draft", widget: "boolean", default: false, required: false }
+      - { label: "Card em Destaque (largura total)", name: "destaque", widget: "boolean", default: false, required: false }
+      - { label: "Tag do Card", name: "tag", widget: "string", default: "SEO" }
+      - { label: "Ícone do Mega Menu", name: "icone", widget: "select", options: ["seo", "geo", "conteudo", "autoridade", "agentico"], default: "seo" }
+      - { label: "Título no Mega Menu", name: "menu_titulo", widget: "string" }
+      - { label: "Badge no Mega Menu (opcional)", name: "menu_badge", widget: "string", required: false }
+      - { label: "Descrição curta no Mega Menu", name: "menu_desc", widget: "string" }
+      - { label: "Title Tag (SEO)", name: "title", widget: "string" }
+      - { label: "Meta Description (SEO)", name: "meta_desc", widget: "text" }
+      - { label: "Descrição Open Graph", name: "og_desc", widget: "text", required: false }
+      - { label: "Nome Curto (Breadcrumb e Cards)", name: "breadcrumb_name", widget: "string" }
+      - { label: "Nome Oficial no Schema.org", name: "service_name", widget: "string" }
+      - { label: "Tipo de Serviço (Schema.org)", name: "service_type", widget: "string" }
+      - { label: "Descrição no Schema.org / llms.txt", name: "service_desc", widget: "text" }
+      - { label: "Etiqueta do Topo (Kicker)", name: "kicker", widget: "string" }
+      - { label: "Título H1 (aceita <span class=\"acento-serif\">)", name: "h1", widget: "string" }
+      - { label: "Chamada em Itálico (Hero)", name: "chamada", widget: "string" }
+      - { label: "Texto de Abertura (Hero)", name: "hero_texto", widget: "text" }
+      - { label: "Resumo no Card da Home", name: "resumo_home", widget: "text" }
+      - label: "Lista de Entregas no Card da Home"
+        name: "entregas_home"
+        widget: "list"
+        field: { label: "Entrega", name: "item", widget: "string" }
+      - { label: "Resumo na Página /servicos/", name: "resumo_hub", widget: "text" }
+      - { label: "Subtítulo das Etapas do Projeto", name: "process_sub", widget: "string" }
+      - label: "4 Etapas do Projeto (Boxes)"
+        name: "process_steps"
+        widget: "list"
+        fields:
+          - { label: "Número (01, 02...)", name: "num", widget: "string" }
+          - { label: "Título", name: "titulo", widget: "string" }
+          - { label: "Descrição", name: "texto", widget: "text" }
+      - label: "Ferramentas Utilizadas"
+        name: "tools"
+        widget: "list"
+        field: { label: "Ferramenta", name: "tool", widget: "string" }
+      - { label: "Etiqueta da Seção Experiência", name: "exp_kicker", widget: "string", default: "VISÃO DE OPERAÇÃO" }
+      - { label: "Título da Seção Experiência", name: "exp_h2", widget: "string" }
+      - { label: "Texto da Seção Experiência (Markdown)", name: "body", widget: "markdown" }
+      - { label: "Citação Editorial", name: "quote", widget: "text", required: false }
+      - { label: "Título do Painel Lateral", name: "aside_title", widget: "string" }
+      - label: "Itens do Painel Lateral"
+        name: "aside_items"
+        widget: "list"
+        fields:
+          - { label: "Destaque", name: "titulo", widget: "string" }
+          - { label: "Texto", name: "texto", widget: "text" }
+      - { label: "Título de Escopo e Entregas", name: "escopo_h2", widget: "string" }
+      - { label: "Subtítulo de Escopo", name: "escopo_sub", widget: "string" }
+      - { label: "Introdução de Escopo", name: "escopo_intro", widget: "text" }
+      - label: "Cards de Escopo"
+        name: "escopo_cards"
+        widget: "list"
+        fields:
+          - { label: "Título", name: "titulo", widget: "string" }
+          - { label: "Descrição", name: "texto", widget: "text" }
+      - { label: "Título de Gestão e Coordenação", name: "coord_h2", widget: "string" }
+      - label: "Parágrafos de Gestão e Coordenação"
+        name: "coord_paras"
+        widget: "list"
+        field: { label: "Parágrafo", name: "p", widget: "text" }
+      - { label: "Etiqueta da Seção Escura (Cenários)", name: "dark_kicker", widget: "string", default: "QUANDO ATACAR" }
+      - { label: "Título da Seção Escura", name: "dark_h2", widget: "string" }
+      - { label: "Subtítulo da Seção Escura", name: "dark_sub", widget: "string" }
+      - { label: "Introdução da Seção Escura", name: "dark_intro", widget: "text" }
+      - label: "Lista de Cenários (Seção Escura)"
+        name: "dark_bullets"
+        widget: "list"
+        fields:
+          - { label: "Negrito inicial", name: "titulo", widget: "string" }
+          - { label: "Complemento", name: "texto", widget: "text" }
+      - label: "Serviços Relacionados"
+        name: "related"
+        widget: "list"
+        fields:
+          - { label: "Link relativo (ex.: ../geo/)", name: "href", widget: "string" }
+          - { label: "Título", name: "titulo", widget: "string" }
+          - { label: "Resumo", name: "texto", widget: "text" }
+          - { label: "Texto do link", name: "cta", widget: "string" }
+      - label: "Perguntas Frequentes (FAQ)"
+        name: "faqs"
+        widget: "list"
+        fields:
+          - { label: "Pergunta", name: "question", widget: "string" }
+          - { label: "Resposta", name: "answer", widget: "text" }
+      - { label: "Título de Contato (Rodapé)", name: "cta_h2", widget: "string" }
+      - { label: "Subtítulo de Contato", name: "cta_sub", widget: "string" }
+      - { label: "HTML Extra no Topo (opcional, usado em SEO Agêntico)", name: "extra_top_html", widget: "code", default_language: "html", output_code_only: true, required: false }
+
+  - name: "configuracoes"
+    label: "Home e Dados Globais"
+    files:
+      - name: "site"
+        label: "Textos da Home, Clientes e Contatos"
+        file: "content/dados/site.yml"
+        fields:
+          - { label: "URL Oficial do Site", name: "site_url", widget: "string" }
+          - { label: "Nome do Autor", name: "author_name", widget: "string" }
+          - { label: "Cargo Curto no Topo", name: "brand_cargo", widget: "string" }
+          - { label: "E-mail de Contato", name: "email", widget: "string" }
+          - { label: "WhatsApp (somente números com DDI)", name: "whatsapp_number", widget: "string" }
+          - { label: "URL do LinkedIn", name: "linkedin_url", widget: "string" }
+          - { label: "Texto do Link LinkedIn", name: "linkedin_label", widget: "string" }
+          - { label: "Texto de Copyright no Rodapé", name: "footer_copy", widget: "string" }
+          - label: "Página Inicial (Home)"
+            name: "home"
+            widget: "object"
+            fields:
+              - { label: "Title Tag", name: "title", widget: "string" }
+              - { label: "Meta Description", name: "meta_desc", widget: "text" }
+              - { label: "Open Graph Description", name: "og_desc", widget: "text" }
+              - { label: "Etiqueta do Hero", name: "hero_kicker", widget: "string" }
+              - { label: "Título H1 do Hero", name: "hero_h1", widget: "string" }
+              - { label: "Chamada do Hero", name: "hero_chamada", widget: "string" }
+              - { label: "Texto do Hero", name: "hero_texto", widget: "text" }
+              - label: "Faixa de Credenciais (4 itens)"
+                name: "sinais"
+                widget: "list"
+                fields:
+                  - { label: "Destaque", name: "valor", widget: "string" }
+                  - { label: "Descrição", name: "rotulo", widget: "string" }
+              - { label: "Título da Seção Serviços", name: "servicos_h2", widget: "string" }
+              - { label: "Subtítulo da Seção Serviços", name: "servicos_sub", widget: "text" }
+              - { label: "Título da Seção Método", name: "metodo_h2", widget: "string" }
+              - { label: "Subtítulo da Seção Método", name: "metodo_sub", widget: "string" }
+              - { label: "Introdução da Seção Método", name: "metodo_intro", widget: "text" }
+              - label: "Etapas do Método"
+                name: "metodo_etapas"
+                widget: "list"
+                fields:
+                  - { label: "Número", name: "num", widget: "string" }
+                  - { label: "Título", name: "titulo", widget: "string" }
+                  - { label: "Parágrafo 1", name: "p1", widget: "text" }
+                  - { label: "Parágrafo 2", name: "p2", widget: "text" }
+              - label: "Clientes e Marcas Atendidas"
+                name: "clientes"
+                widget: "list"
+                field: { label: "Marca", name: "marca", widget: "string" }
+              - { label: "Título da Seção Sobre", name: "sobre_h2", widget: "string" }
+              - { label: "Subtítulo da Seção Sobre", name: "sobre_sub", widget: "string" }
+              - label: "Parágrafos da Seção Sobre"
+                name: "sobre_paragrafos"
+                widget: "list"
+                field: { label: "Parágrafo", name: "p", widget: "text" }
+              - { label: "Título de Contato", name: "contato_h2", widget: "string" }
+              - { label: "Subtítulo de Contato", name: "contato_sub", widget: "string" }
+              - { label: "Texto de Contato", name: "contato_texto", widget: "text" }
