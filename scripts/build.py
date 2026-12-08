@@ -224,10 +224,10 @@ def render_head(title: str, meta_desc: str, og_desc: str, canonical_url: str, og
 
 <link rel="icon" type="image/svg+xml" href="{asset_prefix}images/favicon.svg">
 
-<!-- Tipografia editorial -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<!-- Tipografia auto-hospedada: preload apenas do que aparece na primeira dobra -->
+<link rel="preload" href="{asset_prefix}fonts/instrument-sans-normal-400-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{asset_prefix}fonts/bricolage-grotesque-normal-400-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{asset_prefix}fonts/instrument-serif-italic-400.woff2" as="font" type="font/woff2" crossorigin>
 
 <link rel="stylesheet" href="{asset_prefix}css/style.css">
 
@@ -388,7 +388,7 @@ def render_contact_and_footer(site: dict, h2: str, sub: str, texto: str, wa_msg:
   </div>
 </footer>
 
-<script src="{asset_prefix}js/script.js"></script>
+<script src="{asset_prefix}js/script.js" defer></script>
 </body>
 </html>
 '''
@@ -687,9 +687,12 @@ def build_home(site: dict, services: list[dict], articles: list[dict]) -> None:
     <div class="container secao__grade secao__grade--sobre">
       <div class="sobre__foto-wrap" data-reveal>
         <div class="sobre__anel" aria-hidden="true"></div>
-        <img class="sobre__foto" src="images/gustavo-foto.jpg"
-             alt="Foto de Gustavo Rodrigues da Silva, estrategista e gestor de SEO e GEO"
-             width="700" height="712" loading="lazy" decoding="async">
+        <picture>
+          <source srcset="images/gustavo-foto.webp" type="image/webp">
+          <img class="sobre__foto" src="images/gustavo-foto.jpg"
+               alt="Foto de Gustavo Rodrigues da Silva, estrategista e gestor de SEO e GEO"
+               width="878" height="894" loading="lazy" decoding="async">
+        </picture>
       </div>
 
       <div class="sobre__texto" data-reveal>

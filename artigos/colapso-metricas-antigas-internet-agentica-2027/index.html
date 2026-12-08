@@ -22,10 +22,10 @@
 
 <link rel="icon" type="image/svg+xml" href="../../images/favicon.svg">
 
-<!-- Tipografia editorial -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<!-- Tipografia auto-hospedada: preload apenas do que aparece na primeira dobra -->
+<link rel="preload" href="../../fonts/instrument-sans-normal-400-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../fonts/bricolage-grotesque-normal-400-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../fonts/instrument-serif-italic-400.woff2" as="font" type="font/woff2" crossorigin>
 
 <link rel="stylesheet" href="../../css/style.css">
 
@@ -474,6 +474,6 @@
   </div>
 </footer>
 
-<script src="../../js/script.js"></script>
+<script src="../../js/script.js" defer></script>
 </body>
 </html>

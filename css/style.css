@@ -10,6 +10,70 @@
 
 @layer reset, base, components, utilities;
 
+/* Fontes auto-hospedadas (subset latin), sem dependência de terceiros */
+@font-face {
+  font-family: "Bricolage Grotesque";
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url("../fonts/bricolage-grotesque-normal-400-800.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "IBM Plex Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/ibm-plex-mono-normal-400.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "IBM Plex Mono";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("../fonts/ibm-plex-mono-normal-500.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Instrument Sans";
+  font-style: italic;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../fonts/instrument-sans-italic-400-700.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Instrument Sans";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../fonts/instrument-sans-normal-400-700.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Instrument Serif";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/instrument-serif-italic-400.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Instrument Serif";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/instrument-serif-normal-400.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
 @media (prefers-reduced-motion: no-preference) {
   @view-transition {
     navigation: auto;
@@ -228,15 +292,6 @@
   .cabecalho__linha > * {
     flex-shrink: 0;
     white-space: nowrap;
-  }
-
-  .cabecalho.is-measuring * {
-    transition: none !important;
-  }
-
-  .cabecalho.is-measuring .nav-mega__painel,
-  .nav-mega:not([open]) > .nav-mega__painel {
-    display: none !important;
   }
 
   .marca {
@@ -643,8 +698,9 @@
     }
   }
 
-  /* Layout Desktop expandido */
-  .cabecalho.is-wide {
+  /* Layout Desktop expandido (apenas CSS, sem medição em JS) */
+  @media (min-width: 60em) {
+  .cabecalho {
     .nav-toggle {
       display: none;
     }
@@ -711,6 +767,7 @@
       grid-column: 1 / -1;
     }
   }
+  }
 
   /* ============================== HERO & ANIMAÇÕES SVG ============================== */
 
@@ -756,29 +813,27 @@
   .ponto { fill: var(--amarelo); }
   .ponto--laranja { fill: var(--laranja); }
 
+  .fluxo-traco {
+    stroke-dasharray: 8 10;
+  }
+
+  .hero__sinal svg {
+    will-change: transform;
+  }
+
+  /* Movimento decorativo só começa depois que a página carregou (classe .anim-pronta via JS) */
   @media (prefers-reduced-motion: no-preference) {
-    .anel--1 { animation: pulsar 5.5s ease-in-out infinite; }
-    .anel--3 { animation: pulsar 5.5s ease-in-out infinite 1.4s; }
-    .anel--2 { animation: girar 48s linear infinite; }
-    .orbita-grupo--1 { animation: girar 32s linear infinite; }
-    .orbita-grupo--2 { animation: girarReverso 44s linear infinite; }
-    .fluxo-traco {
-      stroke-dasharray: 8 10;
+    html.anim-pronta .hero__sinal svg {
+      animation: girar 140s linear infinite;
+    }
+
+    html.anim-pronta .fluxo-traco {
       animation: fluirTraco 14s linear infinite;
     }
   }
 
-  @keyframes pulsar {
-    0%, 100% { scale: 1; opacity: 0.85; }
-    50% { scale: 1.045; opacity: 0.42; }
-  }
-
   @keyframes girar {
     to { rotate: 360deg; }
-  }
-
-  @keyframes girarReverso {
-    to { rotate: -360deg; }
   }
 
   @keyframes fluirTraco {
@@ -1117,6 +1172,10 @@
     border-radius: 24px;
     opacity: 0.45;
     z-index: 0;
+  }
+
+  .sobre__foto-wrap picture {
+    display: block;
   }
 
   .sobre__foto {
